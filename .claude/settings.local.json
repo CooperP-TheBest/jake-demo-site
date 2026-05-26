@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Dev\\\\jake-demo-site\")",
+      "Bash(sleep 8 && cat /c/Users/coope/AppData/Local/Temp/claude/C--Dev-jake-demo-site/e1271227-424c-4701-a8ef-a271a4ed85a4/tasks/b7gp2em0e.output 2>/dev/null | tail -20)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npm run *)",
+      "Bash(ls -lt /mnt/c/Dev/jake-demo-site/public/images/)",
+      "Bash(find /c/Users -maxdepth 4 -name \"*.jpg\" 2>/dev/null | head -30)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Bash(ipconfig)",
+      "Bash(findstr /i \"IPv4\")",
+      "Bash(findstr /v \"127.0.0.1\")",
+      "Bash(Get-Process -Name node -ErrorAction SilentlyContinue)",
+      "Bash(Stop-Process -Force)",
+      "Bash(Start-Sleep -Seconds 1)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(npx next *)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(curl -s http://localhost:3000/journey)",
+      "Bash(pkill -f \"next\")",
+      "Bash(rm -rf /mnt/c/Dev/jake-demo-site/.next)",
+      "Bash(cd /mnt/c/Dev/jake-demo-site && npx next dev --hostname 0.0.0.0 --port 3000 2>&1 &)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/journey)",
+      "Bash(curl -s \"http://localhost:3000/_next/static/css/app/layout.css?v=1779830519278\")",
+      "Bash(curl -s -o /dev/null -w \"status: %{http_code}\" http://localhost:3000/journey)",
+      "Bash(curl -sv http://localhost:3000/_next/static/css/app/layout.css?v=1779830677684)",
+      "Bash(curl -s \"http://localhost:3000/_next/static/css/app/layout.css?v=1779830677684\")",
+      "Bash(git add *)",
+      "Bash(git -C \"C:\\\\Dev\\\\jake-demo-site\" init)",
+      "Bash(git -C \"C:\\\\Dev\\\\jake-demo-site\" add .)",
+      "Bash(git -C \"C:\\\\Dev\\\\jake-demo-site\" status)",
+      "Bash(git rm *)"
+    ]
+  }
+}
