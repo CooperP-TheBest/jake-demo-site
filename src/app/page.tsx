@@ -164,9 +164,7 @@ export default function HomePage() {
             men in moments when steadiness was everything.
           </p>
           <p className="text-white leading-relaxed text-base">
-            Explore his gallery to see the moments that defined his service, or
-            read his full journey from the kennels of training to the quiet of an
-            earned retirement.
+            Explore the moments, memories, and quiet presence that made Jake unforgettable.
           </p>
         </motion.div>
 
